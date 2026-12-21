@@ -1,11 +1,11 @@
 # ItalyStrap Storage API
 
-[![Test Application](https://github.com/ItalyStrap/storage/actions/workflows/test.yml/badge.svg)](https://github.com/ItalyStrap/storage/actions/workflows/test.yml)
 [![Latest Stable Version](https://img.shields.io/packagist/v/italystrap/storage.svg)](https://packagist.org/packages/italystrap/storage)
 [![Total Downloads](https://img.shields.io/packagist/dt/italystrap/storage.svg)](https://packagist.org/packages/italystrap/storage)
 [![Latest Unstable Version](https://img.shields.io/packagist/vpre/italystrap/storage.svg)](https://packagist.org/packages/italystrap/storage)
-[![License](https://img.shields.io/packagist/l/italystrap/storage.svg)](https://packagist.org/packages/italystrap/storage)
 ![PHP from Packagist](https://img.shields.io/packagist/php-v/italystrap/storage)
+[![License](https://img.shields.io/packagist/l/italystrap/storage.svg)](https://packagist.org/packages/italystrap/storage)
+[![Test Application](https://github.com/ItalyStrap/storage/actions/workflows/test.yml/badge.svg)](https://github.com/ItalyStrap/storage/actions/workflows/test.yml)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2FItalyStrap%2Fstorage%2Fmaster)](https://dashboard.stryker-mutator.io/reports/github.com/ItalyStrap/storage/master)
 
 Storage API for WordPress the OOP way
@@ -14,6 +14,7 @@ This package provides API for WordPress Transients, Cache, Options, and ThemeMod
 ## Table Of Contents
 
 * [Installation](#installation)
+* [Introduction](#introduction)
 * [Basic Usage](#basic-usage)
 * [Advanced Usage](#advanced-usage)
 * [Contributing](#contributing)
@@ -384,5 +385,3 @@ All feedback / bug reports / pull requests are welcome.
 Copyright (c) 2019 Enea Overclokk, ItalyStrap
 
 This code is licensed under the [MIT](LICENSE).
-
-## Credits

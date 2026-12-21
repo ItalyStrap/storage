@@ -1,13 +1,16 @@
-## Docker
+# Docker
 .docker/
 
-## Composer
+# Composer
 /vendor/
-*.lock
+/composer.lock
 
-## WP Bowser
+# WP Bowser
 *.local
 codeception.yml
 
-## Infection
+# Infection
 infection.json
+
+# Bone
+bone.*
