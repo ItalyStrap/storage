@@ -54,7 +54,8 @@ class Option implements StoreInterface
             return false;
         }
 
-        if (!$this->get($key)) {
+        // Nothing stored under the key, nothing to delete.
+        if ($this->get($key) === null) {
             return true;
         }
 

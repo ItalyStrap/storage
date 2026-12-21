@@ -33,7 +33,8 @@ class BinaryCacheDecorator implements CacheInterface
             && \array_key_exists($generated_key, $data)
             && \is_string($data[$generated_key])
         ) {
-            return $this->decode($data[$generated_key]) ?: $data;
+            $decoded = $this->decode($data[$generated_key]);
+            return \in_array($decoded, [false, '', '0'], true) ? $data : $decoded;
         }
 
         return $data;
